@@ -5,17 +5,17 @@ permalink: /about/
 
 ## General Information
 
-Sarris Lab was established in 2017 as part of the [Institute of Molecular Biology and Biotechnology (I.M.B.B.)](https://www.imbb.forth.gr/imbb-people/el/sarris-home) in the Foundation of Research and Technology Hellas (F.O.R.T.H). Since 2019, the lab is also part of [the Biology Department, University of Crete](https://www.biology.uoc.gr/index.php/en/research/biotechnology-and-applied-biology?view=article&id=256:sarris-panagiotis&catid=27:dep-en-gb) to study the Microbiology & Host – Microbe Interactions and teach the Microbiology class in the undergraduate curriculum.
+Sarris Lab was established in 2017 as part of the [Institute of Molecular Biology and Biotechnology (I.M.B.B.)](https://www.imbb.forth.gr/en/research/show/&uid=80&tab=91) in the Foundation for Research and Technology Hellas (F.O.R.T.H.). Since 2019, the lab is also part of [the Biology Department, University of Crete](https://www.biology.uoc.gr/index.php/en/research/biotechnology-and-applied-biology?view=article&id=256:sarris-panagiotis&catid=27:dep-en-gb) to study the Microbiology & Host – Microbe Interactions and teach the Microbiology class in the undergraduate curriculum.
 
 Our lab welcomes highly motivated individuals who wish to address important biological questions, relevant to the lab’s fields in a friendly and international environment.  
-If you are interested in joining us as a **PostDoc, MSc/PhD student** or **Research Assistant**, please send an email to: [p.sarris\[at\]imbb.forth.gr](mailto:p.sarris@exeter.ac.uk) to further discuss projects and funding opportunities. Moreover if you wish to get in touch with us for potential co-operations or new project proposals, you are strongly encouraged to do so!
+If you are interested in joining us as a **PostDoc, MSc/PhD student** or **Research Assistant**, please send an email to: [p.sarris\[at\]imbb.forth.gr](mailto:p.sarris@imbb.forth.gr) to further discuss projects and funding opportunities. Moreover if you wish to get in touch with us for potential co-operations or new project proposals, you are strongly encouraged to do so!
 
 ## Location
 
 {% include map.html latitude="35.30616" longitude="25.08154" %}
 
 **Lab E202**, **Department of Biology**, **University of Crete**  
-**Voutes University Campus, GR-70013,P.O.Box 2208, Heraklion, Crete, Greece**  
+**Voutes University Campus, GR-70013, P.O. Box 2208, Heraklion, Crete, Greece**  
 **Tel: +302810394356**
 
 ## Teaching

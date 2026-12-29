@@ -14,8 +14,8 @@ redirect_from:
 ## Previous members
 
 <!-- One line per person:  - **Name** *(Role)*  -->
-- **Tonia Papoulia** *(Undergraduate student)*
-- **Eva Koutentaki** *(Undergraduate student)*
+- **Tonia Papoulia** *(Undergraduate Student)*
+- **Eva Koutentaki** *(Undergraduate Student)*
 - **Katerina Antonou** *(Undergraduate Student)*
 - **Nektaria Kokolaki** *(Graduate Student)*
 - **Krisilda Kates** *(Undergraduate Student)*
@@ -29,7 +29,7 @@ redirect_from:
 - **George Angelakis** *(Undergraduate Student)*
 - **Sotiris Marinos** *(Undergraduate Student)*
 - **Georgios Antonopoulos** *(Undergraduate Student)*
-- **Glykeria (RIta) Mermigka** *(Postdoctoral Fellow)*
+- **Glykeria (Rita) Mermigka** *(Postdoctoral Fellow)*
 - **Aggeliki Sagia** *(Postgraduate Student)*
 - **Anastasia Maroufidou** *(Undergraduate Student)*
 - **Kiriakos Mavridis** *(Undergraduate Student)*

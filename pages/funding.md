@@ -11,7 +11,7 @@ Bio-Stabilized Multiphase Materials as Carriers for Biopesticides
 
 HORIZON, MSCA 2023, 2023-2027
 
-Coordinator: Forschungszentrum Jülich GMBH, Germany
+Coordinator: Forschungszentrum Jülich GmbH, Germany
 
 ### Biosolutions
 
@@ -47,7 +47,7 @@ Coordinator: SarrisLab
 
 ### AGROFOOD
 
-Flagship action for research in the agro-food sector of Crete: four institutions, four be nchmarks
+Flagship action for research in the agro-food sector of Crete: four institutions, four benchmarks
 
 GSRT Flagship Action, 2019 – 2021
 
