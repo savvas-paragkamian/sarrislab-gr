@@ -1,0 +1,18 @@
+{%- comment -%}
+  Photo gallery: shows every picture found in one folder.
+
+  Use in a page:   {% include gallery.html folder="/assets/images/about/lab-photos/" %}
+
+  To add a photo, upload it to that folder - nothing else to edit.
+  Photos are ordered by file name, from Z to A and from the highest number to the
+  lowest, so a photo named 2027-05-retreat.jpg is shown before 2026-11-seminar.jpg.
+{%- endcomment -%}
+{%- assign photos = site.static_files | where_exp: "file", "file.path contains include.folder" | sort: "path" | reverse -%}
+<div class="gallery">
+{%- for photo in photos %}
+{%- assign type = photo.extname | downcase %}
+{%- if type == ".jpg" or type == ".jpeg" or type == ".png" or type == ".webp" or type == ".gif" %}
+<a href="{{ photo.path }}"><img src="{{ photo.path }}" alt="{{ include.alt | default: 'Lab photo' | escape }}" loading="lazy"></a>
+{%- endif %}
+{%- endfor %}
+</div>

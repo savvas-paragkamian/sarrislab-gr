@@ -1,0 +1,67 @@
+# ============================================================================
+#  Sarris Lab website - general settings
+#
+#  You can change the text inside the "quotes" below. Keep the quotes.
+#  Page text is NOT here: it lives in the "pages" folder (see README.md).
+# ============================================================================
+
+# Name and one-line description, shown at the top of every page
+title: "Sarris Lab"
+tagline: "Microbiology and Host-Microbe Interactions Lab at IMBB FORTH & Dept. of Biology, UoC"
+
+# Short summary used by search engines and when the site is shared on social media
+description: "Our lab has a threefold aim that revolves around elucidating the mechanisms that govern microbe-host interactions in plant diseases, enhancing growth promotion in crops and exploring the beneficial aspects of extremophiles for plants and humans alike."
+
+# Round logo next to the site name (also used as the browser tab icon)
+logo: /assets/images/site/logo.png
+
+# Lines shown at the bottom of every page
+footer:
+  - "Microbiology and Host-Microbe Interactions Lab"
+  - "IMBB FORTH & Dept. of Biology, University of Crete"
+  - "Voutes University Campus, Heraklion, Crete, Greece"
+
+
+# ============================================================================
+#  Technical settings - there is normally no reason to change anything below
+# ============================================================================
+
+lang: en
+markdown: kramdown
+
+# Stop with a clear error (instead of publishing a broken page) when the
+# settings block at the top of a page contains a mistake.
+strict_front_matter: true
+
+# Only plugins that GitHub Pages supports out of the box.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Page titles come from the "title:" line of each page, not from its first heading.
+titles_from_headings:
+  enabled: false
+
+# Old addresses are forwarded with "redirect_from:" at the top of a page; no extra list file is needed.
+redirect_from:
+  json: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/images/home/hero.png   # picture shown when a page is shared on social media
+
+# Files that are part of the repository but must not be published on the website.
+exclude:
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - LICENSE
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

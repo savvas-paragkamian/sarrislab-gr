@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Sarris Lab - design of the whole site (one file)
+
+   1. Colours, fonts and sizes   <- most design changes happen here
+   2. Basics (text, links, headings)
+   3. Top of the page (logo, name, menu) and bottom of the page
+   4. Pictures placed beside text ( {: .left} and {: .right} )
+   5. Building blocks: tiles, people, slideshow, publication cards, map, gallery
+   6. Adjustments for individual pages
+   7. Small screens (phones)
+   ========================================================================== */
+
+
+/* 1. Colours, fonts and sizes
+   ========================================================================== */
+
+:root {
+  --background: #1a2530;        /* dark navy page background */
+  --text: #f4e7f0;              /* body text */
+  --heading: #ffffff;           /* headings, site name, menu */
+  --link: #e0a3c8;              /* links: a lighter tint of the lab's mauve, readable on navy */
+  --accent: #8d3f6e;            /* the lab's mauve, used for small highlights */
+  --line: rgba(255, 255, 255, 0.14);
+
+  --font-text: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Jost", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --page-width: 1100px;         /* widest the page content gets */
+  --text-width: 46rem;          /* comfortable line length for centred text */
+}
+
+/* The two fonts are stored in assets/fonts, so the site loads nothing from other websites. */
+@font-face {
+  font-family: "Jost"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("../fonts/jost-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Jost"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("../fonts/jost-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../fonts/nunito-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../fonts/nunito-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Nunito"; font-style: italic; font-weight: 400 800; font-display: swap;
+  src: url("../fonts/nunito-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Nunito"; font-style: italic; font-weight: 400 800; font-display: swap;
+  src: url("../fonts/nunito-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+
+/* 2. Basics
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--heading);
+  margin: 2.2em 0 0.7em;
+}
+h2 { font-size: clamp(1.6rem, 1.25rem + 1.6vw, 2.4rem); }
+h3 { font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.65rem); margin-top: 1.8em; }
+h4 { font-size: 1.2rem; }
+
+p, ul, ol { margin: 0 0 1.1em; }
+li { margin-bottom: 0.25em; }
+
+a { color: var(--link); text-underline-offset: 0.2em; }
+a:hover { color: var(--heading); }
+a:focus-visible, button:focus-visible, .slides:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+img { max-width: 100%; height: auto; }
+
+hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; clear: both; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.skip-link { position: absolute; left: -999px; top: 0; padding: 0.5rem 1rem; background: var(--heading); color: var(--background); z-index: 10; }
+.skip-link:focus { left: 0; }
+
+
+/* 3. Top and bottom of the page
+   ========================================================================== */
+
+.site-header { padding: 1.25rem clamp(1rem, 3vw, 2rem) 0.5rem; }
+
+.brand { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }
+.brand-logo img { display: block; width: 56px; height: 56px; }
+.brand-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem);
+  letter-spacing: 0.01em;
+  color: var(--heading);
+  text-decoration: none;
+}
+.brand-tagline { margin: 0; font-family: var(--font-heading); font-size: 0.95rem; color: var(--heading); }
+
+.site-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; margin-top: 1.25rem; }
+.site-nav a {
+  padding: 0.3rem 0;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--heading);
+  border-bottom: 2px solid transparent;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"] { border-bottom-color: var(--link); }
+
+main {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 2.5rem clamp(1rem, 3vw, 2rem) 3rem;
+}
+main::after { content: ""; display: block; clear: both; }
+main > h2:first-of-type { margin-top: 0; }
+
+.site-footer { padding: 3rem 1rem 4rem; text-align: center; font-size: 0.85rem; }
+.site-footer p { margin: 0; }
+
+
+/* 4. Pictures placed beside text
+   In a page, write  {: .left}  or  {: .right}  directly after a picture to place it
+   beside the text that follows. Without it, a picture sits on its own line.
+   Every "## heading" starts below the pictures of the section before it.
+   ========================================================================== */
+
+main img.left, main img.right { max-width: 46%; margin-bottom: 2.5rem; }
+main img.left  { float: left;  clear: left;  margin-right: 2.5rem; }
+main img.right { float: right; clear: right; margin-left: 2.5rem; }
+main h2 { clear: both; }
+
+
+/* 5. Building blocks
+   ========================================================================== */
+
+/* Tiles (home page) */
+.tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; margin: 2.5rem 0 1rem; text-align: left; }
+.tile {
+  position: relative;
+  grid-column: span 2;                 /* three tiles per row ... */
+  display: flex; align-items: flex-end;
+  min-height: 250px; padding: 1rem;
+  overflow: hidden;
+  background: #0d141b;
+  text-decoration: none;
+}
+.tile:nth-child(-n+2) { grid-column: span 3; }   /* ... except the first two, which share the first row */
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.tile:hover img { transform: scale(1.04); }
+.tile-label {
+  position: relative; width: 100%; padding: 0.7rem 1.6rem;
+  font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700;
+  color: #000; text-decoration: underline; text-underline-offset: 0.2em;
+  background: linear-gradient(135deg, rgb(238, 238, 238) 0%, rgba(255, 255, 255, 0.66) 51%, rgb(169, 184, 195) 100%);
+}
+
+/* People */
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2.5rem 2rem; margin: 2.5rem 0; }
+.person img { display: block; width: 100%; max-width: 250px; aspect-ratio: 1; object-fit: cover; }
+.person h3 { margin: 0.7rem 0 0.2rem; font-size: 1.5rem; }
+.person-role { margin: 0 0 0.35rem; font-weight: 700; }
+.person-about { font-size: 0.92rem; }
+.person-about p { margin: 0 0 0.4rem; }
+.person-about ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+
+/* Slideshow */
+.slideshow { position: relative; max-width: 760px; margin: 0 auto 3rem; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slides img { flex: 0 0 100%; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; scroll-snap-align: center; }
+.slideshow button {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 2.6rem; height: 2.6rem; padding: 0 0 0.2rem;
+  border: 1px solid var(--line); border-radius: 50%;
+  background: rgba(26, 37, 48, 0.75); color: var(--heading);
+  font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+.slideshow button:hover { background: var(--accent); }
+.slide-prev { left: 0.6rem; }
+.slide-next { right: 0.6rem; }
+
+/* Publication cards */
+.pub-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin: 1.5rem 0 3rem; }
+.pub-card { display: block; overflow: hidden; background: #f9fbfb; color: #1a2530; text-decoration: none; transition: transform 0.2s ease; }
+.pub-card:hover { transform: translateY(-3px); color: #1a2530; }
+.pub-card img { display: block; width: 100%; height: auto; }
+.pub-card-text {
+  display: flex; flex-direction: column; justify-content: center; gap: 0.5rem;
+  aspect-ratio: 3 / 2; padding: 1.5rem 1.75rem; text-align: center;
+  border-top: 0.75rem solid var(--accent); border-bottom: 0.75rem solid var(--accent);
+}
+.pub-title { font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; line-height: 1.3; text-transform: uppercase; color: var(--background); }
+.pub-authors { font-weight: 600; color: var(--accent); }
+.pub-journal { font-weight: 700; }
+.pub-date { font-size: 0.9rem; }
+
+/* Map */
+.map iframe { display: block; width: 100%; height: 420px; border: 0; }
+.map p { margin: 0.4rem 0 1.5rem; font-size: 0.85rem; }
+
+/* Photo gallery */
+.gallery { columns: 3 260px; column-gap: 0.5rem; margin: 1.5rem 0; }
+.gallery a { display: block; margin-bottom: 0.5rem; break-inside: avoid; }
+.gallery img { display: block; width: 100%; transition: opacity 0.2s ease; }
+.gallery a:hover img { opacity: 0.85; }
+
+
+/* 6. Individual pages
+   ========================================================================== */
+
+/* Home: everything centred, large collage on top */
+.page-home main { text-align: center; }
+.page-home main > p { max-width: var(--text-width); margin-left: auto; margin-right: auto; }
+.page-home main > p:has(> img) { max-width: 900px; }
+.page-home main > h2 { margin-top: 1rem; }
+
+/* People: previous members in two columns under a centred heading */
+.page-people main > h2 { text-align: center; }
+.page-people main > ul { max-width: 52rem; margin-left: auto; margin-right: auto; columns: 2; column-gap: 3rem; }
+.page-people main > ul li { break-inside: avoid; }
+
+/* Publications: the long numbered list */
+.page-publications main > ol { padding-left: 2.6rem; font-size: 0.92rem; }
+.page-publications main > ol li { margin-bottom: 0.6rem; overflow-wrap: anywhere; }
+
+/* Funding: a centred list of projects */
+.page-funding main { max-width: var(--text-width); text-align: center; }
+.page-funding main h3 { margin: 2rem 0 0.4rem; font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem); }
+.page-funding main p { margin-bottom: 0.5rem; }
+
+
+/* 7. Small screens
+   ========================================================================== */
+
+@media (max-width: 700px) {
+  .tiles { grid-template-columns: 1fr; }
+  .tile, .tile:nth-child(-n+2) { grid-column: auto; }
+
+  main img.left, main img.right { float: none; display: block; max-width: 100%; margin: 0 auto 1.5rem; }
+
+  .pub-cards { grid-template-columns: 1fr; }
+  .page-people main > ul { columns: 1; }
+  .map iframe { height: 320px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}

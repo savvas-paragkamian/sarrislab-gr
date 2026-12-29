@@ -1,0 +1,21 @@
+# The menu at the top of every page, in this order.
+#
+#   text   the word shown in the menu
+#   href   where it leads: a page of this site (like /people/) or a full web address
+#
+# To add an entry, copy two lines (text + href), paste them and change the values.
+
+- text: People
+  href: /people/
+
+- text: Research
+  href: /research/
+
+- text: Publications
+  href: /publications/
+
+- text: Funding
+  href: /funding/
+
+- text: About
+  href: /about/

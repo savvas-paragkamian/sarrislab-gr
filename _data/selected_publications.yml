@@ -1,0 +1,54 @@
+# The highlighted publications at the top of the Publications page, in this order.
+#
+# To add one: copy a block (from "- title:" down to the next empty line), paste it
+# where it should appear and change the text. Keep the "quotes" around the title.
+#
+#   title    title of the paper (keep it inside "quotes")
+#   authors  list of authors
+#   journal  name of the journal
+#   date     publication date, written the way it should be shown
+#   link     page that opens when the card is clicked (PubMed or the journal)
+#   image    optional: a ready-made card picture, uploaded to assets/images/publications/
+#            Without an "image" line the card is drawn automatically from the text above.
+
+- title: "Understanding enemy's weapons to an effective prevention: common virulence effects across microbial phytopathogens kingdoms"
+  authors: Kotsaridis K, Tsakiri D, Sarris PF
+  journal: Critical Reviews in Microbiology
+  date: 16 Jun 2022
+  link: https://pubmed.ncbi.nlm.nih.gov/35709325/
+  image: /assets/images/publications/kotsaridis-2022-critical-reviews-in-microbiology.png
+
+- title: "The host exocyst complex is targeted by a conserved bacterial type-III effector that promotes virulence"
+  authors: Michalopoulou VA, Mermigka G, Kotsaridis K, Mentzelopoulou A, Celie PHN, Moschou PN, Jones JDG, Sarris PF
+  journal: The Plant Cell
+  date: 30 May 2022
+  link: https://pubmed.ncbi.nlm.nih.gov/35640532/
+  image: /assets/images/publications/michalopoulou-2022-the-plant-cell.png
+
+- title: "Endophytic bacterial isolates from halophytes demonstrate phytopathogen biocontrol and plant growth promotion under high salinity"
+  authors: Christakis CA, Daskalogiannis G, Chatzaki A, Markakis EA, Mermigka G, Sagia A, Rizzo GF, Catara V, Lagkouvardos I, Studholme DJ, Sarris PF
+  journal: Frontiers in Microbiology
+  date: 04 May 2021
+  link: https://pubmed.ncbi.nlm.nih.gov/34017321/
+  image: /assets/images/publications/christakis-2021-frontiers-in-microbiology.png
+
+- title: "Expression of putative effectors of different Xylella fastidiosa strains triggers cell death-like responses in various Nicotiana model plants"
+  authors: Sertedakis M, Kotsaridis K, Tsakiri D, Mermigka G, Dominguez-Ferreras A, Ntoukakis V, Sarris PF
+  journal: Molecular Plant Pathology
+  date: 09 October 2021
+  link: https://pubmed.ncbi.nlm.nih.gov/34628713/
+  image: /assets/images/publications/sertedakis-2021-molecular-plant-pathology.png
+
+- title: "A plant immune receptor detects pathogen effectors that target WRKY transcription factors"
+  authors: Panagiotis F Sarris, Zane Duxbury, Sung Un Huh, Yan Ma, Cécile Segonzac, Jan Sklenar, Paul Derbyshire, Volkan Cevik, Ghanasyam Rallapalli, Simon B Saucet, Lennart Wirthmueller, Frank LH Menke, Kee Hoon Sohn, Jonathan DG Jones
+  journal: Cell
+  date: 21 May 2015
+  link: https://pubmed.ncbi.nlm.nih.gov/26000484/
+  image: /assets/images/publications/sarris-2015-cell.png
+
+- title: "Structural basis for assembly and function of a heterodimeric plant immune receptor"
+  authors: Simon J Williams, Kee Hoon Sohn, Li Wan, Maud Bernoux, Panagiotis F Sarris, Cecile Segonzac, Thomas Ve, Yan Ma, Simon B Saucet, Daniel J Ericsson, Lachlan W Casey, Thierry Lonhienne, Donald J Winzor, Xiaoxiao Zhang, Anne Coerdt, Jane E Parker, Peter N Dodds, Bostjan Kobe, Jonathan DG Jones
+  journal: Science
+  date: 18 April 2014
+  link: https://pubmed.ncbi.nlm.nih.gov/24744375/
+  image: /assets/images/publications/williams-2014-science.png

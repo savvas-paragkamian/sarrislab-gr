@@ -1,0 +1,22 @@
+{%- comment -%}
+  Cards for the highlighted publications, listed in _data/selected_publications.yml
+  A publication with an "image" is shown as that picture; without one, the card
+  is drawn from its title, authors, journal and date.
+{%- endcomment -%}
+<div class="pub-cards">
+{%- for pub in site.data.selected_publications %}
+{%- capture summary %}{{ pub.title }}. {{ pub.authors }}. {{ pub.journal }}, {{ pub.date }}.{% endcapture %}
+{%- if pub.image %}
+<a class="pub-card" href="{{ pub.link }}" target="_blank" rel="noopener">
+<img src="{{ pub.image }}" alt="{{ summary | escape }}" loading="lazy" width="1200" height="800">
+</a>
+{%- else %}
+<a class="pub-card pub-card-text" href="{{ pub.link }}" target="_blank" rel="noopener">
+<strong class="pub-title">{{ pub.title | escape }}</strong>
+<span class="pub-authors">{{ pub.authors | escape }}</span>
+<span class="pub-journal">{{ pub.journal | escape }}</span>
+<span class="pub-date">{{ pub.date | escape }}</span>
+</a>
+{%- endif %}
+{%- endfor %}
+</div>

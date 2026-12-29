@@ -1,0 +1,12 @@
+{%- comment -%}
+  Picture tiles that link to other pages (used on the home page).
+  The tiles are listed under "tiles:" at the top of the page that uses this block.
+{%- endcomment -%}
+<div class="tiles">
+{%- for tile in page.tiles %}
+<a class="tile" href="{{ tile.link }}">
+<img src="{{ tile.image }}" alt="" loading="lazy"{% if tile.position %} style="object-position: {{ tile.position }}"{% endif %}>
+<span class="tile-label">{{ tile.title | escape }}</span>
+</a>
+{%- endfor %}
+</div>

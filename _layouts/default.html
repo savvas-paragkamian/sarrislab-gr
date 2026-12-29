@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="{{ site.logo | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+</head>
+
+{%- comment -%} Each page gets its own class (page-home, page-people, ...) so the design can target it. {%- endcomment %}
+<body class="page-{{ page.name | split: '.' | first }}">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <a class="brand-logo" href="{{ '/' | relative_url }}" aria-hidden="true" tabindex="-1"><img src="{{ site.logo | relative_url }}" alt="" width="56" height="56"></a>
+      <a class="brand-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <p class="brand-tagline">{{ site.tagline | escape }}</p>
+    </div>
+    <nav class="site-nav" aria-label="Main menu">
+      {%- for item in site.data.navigation %}
+      <a href="{{ item.href | relative_url }}"{% if page.url == item.href %} aria-current="page"{% endif %}>{{ item.text | escape }}</a>
+      {%- endfor %}
+    </nav>
+  </header>
+
+  <main id="content">
+    <h1 class="visually-hidden">{{ page.title | default: site.title | escape }}</h1>
+    {%- comment -%}
+      Pages are written with plain links that start with "/", for example
+      /people/ or /assets/images/people/photo.jpg. The lines below put the site's
+      base address in front of them, so the very same pages work on sarrislab.gr
+      and on a preview address such as username.github.io/sarrislab-gr.
+      (Links that start with "//" are full web addresses and are left alone.)
+    {%- endcomment -%}
+    {%- assign href_base = 'href="' | append: site.baseurl | append: '/' -%}
+    {%- assign src_base = 'src="' | append: site.baseurl | append: '/' -%}
+    {{ content
+      | replace: 'href="//', 'href="~~' | replace: 'src="//', 'src="~~'
+      | replace: 'href="/', href_base   | replace: 'src="/', src_base
+      | replace: 'href="~~', 'href="//' | replace: 'src="~~', 'src="//' }}
+  </main>
+
+  <footer class="site-footer">
+    {%- for line in site.footer %}
+    <p>{{ line | escape }}</p>
+    {%- endfor %}
+  </footer>
+</body>
+</html>

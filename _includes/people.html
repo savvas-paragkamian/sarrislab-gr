@@ -1,0 +1,22 @@
+{%- comment -%}
+  Grid of current lab members. The people are listed in _data/people.yml
+  A person without a photo gets the lab logo as a placeholder.
+{%- endcomment -%}
+<div class="people">
+{%- for person in site.data.people %}
+<article class="person">
+{%- if person.image %}
+<img src="{{ person.image }}" alt="Portrait of {{ person.name | escape }}" loading="lazy" width="250" height="250">
+{%- else %}
+<img src="{{ site.logo }}" alt="" loading="lazy" width="250" height="250">
+{%- endif %}
+<h3>{{ person.name | escape }}</h3>
+{%- if person.role %}
+<p class="person-role">{{ person.role | escape }}</p>
+{%- endif %}
+{%- if person.description %}
+<div class="person-about">{{ person.description | markdownify }}</div>
+{%- endif %}
+</article>
+{%- endfor %}
+</div>

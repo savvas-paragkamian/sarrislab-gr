@@ -1,0 +1,63 @@
+# Current lab members, in the order they appear on the People page.
+#
+# To add a person: copy one block (from "- name:" down to the next empty line),
+# paste it where the person should appear and change the text.
+# Keep the spaces at the start of the lines exactly as they are.
+#
+#   name         the person's name
+#   role         shown in bold under the name (optional)
+#   image        the photo, uploaded to assets/images/people/ (optional; it is cropped to a square)
+#   description  one or two sentences, written on the line below "description: >"
+#                (optional; *asterisks* give italics)
+#
+# When someone leaves the lab: delete their block here and add a line for them
+# under "Previous members" in pages/people.md.
+
+- name: Panagiotis F. Sarris
+  image: /assets/images/people/panagiotis-sarris.jpg
+  description: |
+    - Associate Professor in Microbiology, Dept. of Biology, Univ. of Crete, GR
+    - Professor in Microbiology and Immunobiology, Biosciences, Univ. of Exeter, UK
+    - Group Leader, Microbiology and Biotechnology, IMBB, FORTH
+
+- name: Vassiliki (Villy) Michalopoulou
+  role: Postdoctoral Fellow
+  image: /assets/images/people/vassiliki-michalopoulou.jpg
+  description: >
+    Plant-microbe interactions, focusing on effectors’ manipulation of the exocyst complex.
+
+- name: Nikolaos Arapitsas
+  role: PhD candidate
+  image: /assets/images/people/nikolaos-arapitsas.jpg
+  description: >
+    Molecular basis of the plant-endophyte interactions with beneficial microbes
+
+- name: Savvas Paragkamian
+  role: Postdoctoral Fellow
+  image: /assets/images/people/savvas-paragkamian.jpg
+  description: >
+    Bioinformatics, Sampling, Statistics and Visualisation with a focus on microbial ecology
+
+- name: Maria Miguel Pires
+  role: MSCA PhD fellow
+  image: /assets/images/people/maria-miguel-pires.jpg
+  description: >
+    Beneficial microbes to develop sustainable solutions for crop protection
+
+- name: Dimitra Karanatsiou
+  role: Undergraduate student
+  image: /assets/images/people/dimitra-karanatsiou.jpg
+  description: >
+    Plant immune response and effector manipulation
+
+- name: Panagiotis Dritsopoulos
+  role: Undergraduate student
+  image: /assets/images/people/panagiotis-dritsopoulos.jpg
+  description: >
+    Microbial VOCs effect in plant immune priming
+
+- name: Pelagia Kapouralou
+  role: Undergraduate student
+  image: /assets/images/people/pelagia-kapouralou.jpg
+  description: >
+    *Janthinobacterium* analysis of the Lab collection and bioinformatic analysis of the genus

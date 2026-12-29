@@ -1,0 +1,39 @@
+# Runs by itself for every proposed change (pull request) and every change on "main".
+#
+# It builds the website exactly the way GitHub Pages does and then checks that no
+# link or picture is broken.
+#   green tick  = the change is fine
+#   red cross   = something needs fixing: open the run and read the lines marked "Error"
+#
+# This check does not publish anything. Publishing is done by GitHub Pages itself.
+
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: check-site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Build the site and check links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+
+      - name: Build the site the way GitHub Pages does
+        uses: actions/jekyll-build-pages@v1
+
+      - name: Check links and pictures
+        run: python3 scripts/check_site.py _site

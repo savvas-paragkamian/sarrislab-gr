@@ -1,0 +1,14 @@
+{%- comment -%}
+  Interactive map (OpenStreetMap) with a marker.
+
+  Use in a page:   {% include map.html latitude="35.30616" longitude="25.08154" %}
+
+  To find the two numbers for another place: open openstreetmap.org, right-click
+  the place and choose "Show address".
+{%- endcomment -%}
+{%- assign lat = include.latitude | plus: 0 -%}
+{%- assign lon = include.longitude | plus: 0 -%}
+<div class="map">
+<iframe title="Map showing where the lab is" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox={{ lon | minus: 0.012 }}%2C{{ lat | minus: 0.006 }}%2C{{ lon | plus: 0.012 }}%2C{{ lat | plus: 0.006 }}&amp;layer=mapnik&amp;marker={{ lat }}%2C{{ lon }}"></iframe>
+<p><a href="https://www.openstreetmap.org/?mlat={{ lat }}&amp;mlon={{ lon }}#map=16/{{ lat }}/{{ lon }}" target="_blank" rel="noopener">Open a larger map</a></p>
+</div>
