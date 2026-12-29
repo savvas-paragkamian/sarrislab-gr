@@ -14,6 +14,9 @@ redirect_from:
 ## Previous members
 
 <!-- One line per person:  - **Name** *(Role)*  -->
+- **Dimitra Karanatsiou** *(Undergraduate Student)*
+- **Panagiotis Dritsopoulos** *(Undergraduate Student)*
+- **Pelagia Kapouralou** *(Undergraduate Student)*
 - **Tonia Papoulia** *(Undergraduate Student)*
 - **Eva Koutentaki** *(Undergraduate Student)*
 - **Katerina Antonou** *(Undergraduate Student)*
