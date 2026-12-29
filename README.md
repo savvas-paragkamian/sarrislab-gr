@@ -26,6 +26,8 @@ change in your own words. For example:
 The agent reads [AGENTS.md](AGENTS.md), which tells it how this site works, and
 prepares a *pull request*: a proposed change you can look at before accepting
 it. Wait for the green tick next to "Check site", then press **Merge**.
+(If GitHub shows the check as "waiting for approval", press
+**Approve and run workflows** first.)
 
 **By hand, in the browser.** Open the file (see the table below), click the
 pencil icon, change the text and press **Commit changes**. To add pictures,
@@ -103,7 +105,10 @@ The site was moved here from WordPress.com. To publish it:
    take up to a day), tick **Enforce HTTPS** on the same settings page.
 5. **Close WordPress last.** Keep the WordPress site until the new one has
    been online for a while, and keep the *domain registration* itself renewed
-   even after the WordPress plan ends.
+   even after the WordPress plan ends. Before closing it, download an export
+   of its content and media library: this repository holds web-sized copies
+   of the photos, not the full-resolution originals, and the long biographies
+   of the old `/members/` page were not carried over.
 
 The old address `/members/` forwards to `/people/`; all other page addresses
 are unchanged, so existing links and search results keep working.
