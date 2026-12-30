@@ -67,6 +67,11 @@ Each of these files starts with a short note that explains how to edit it.
 - **Spaces at the start of a line matter** in `_data/` files and in the block
   between the two `---` lines at the top of a page. The safest way to add an
   entry is to copy an existing one and change its text.
+- **The publication list** holds the papers that have P. F. Sarris among the
+  authors, newest first. So far preprints have not been listed; a paper is
+  added once it is published in a journal.
+- **This repository is public.** Anyone can read every file in it, including
+  all earlier versions, so only put here what may appear on the website.
 
 ## If something goes wrong
 
@@ -80,38 +85,44 @@ version, the previous version simply stays online. Every earlier version of
 every file is kept under **History**, and any change can be undone with
 **Revert**.
 
-## Going live (one-time steps)
+## Where the site lives
 
-The site was moved here from WordPress.com. To publish it:
+- **Publishing.** GitHub Pages publishes the `main` branch (*Settings > Pages*:
+  "Deploy from a branch", `main`, `/ (root)`). Under the **Actions** tab every
+  change gets a "pages build and deployment" run; when it is green, the change
+  is online.
+- **Address.** The site is at `https://sarrislab.gr`. Addresses starting with
+  `www.` or `http://` forward to it. GitHub issues and renews the security
+  (HTTPS) certificate by itself.
+- **Domain name.** `sarrislab.gr` is registered at
+  [Papaki](https://www.papaki.com), which also runs its DNS (nameservers
+  `dns1.papaki.gr` and `dns2.papaki.gr`). Keep the registration renewed there:
+  if it lapses, the address stops working.
+- **DNS records.** These five records at Papaki point the name to GitHub.
+  There is normally no reason to touch them. They are found in the Papaki
+  panel under *Domains και Προϊόντα > sarrislab.gr > Domain & DNS >
+  Διαμόρφωση DNS > Επεξεργασία ζώνης DNS*.
 
-1. **Switch on GitHub Pages.** In this repository: *Settings > Pages >
-   Build and deployment*. Source: **Deploy from a branch**; branch: **main**,
-   folder: **/ (root)**; Save.
-   Note: publishing from a *private* repository needs a paid GitHub plan (Pro,
-   Team or Enterprise). On a free account, either upgrade or make the
-   repository public. The published website is public in both cases.
-2. **Look at the preview.** After a minute or two the site appears at
-   `https://savvas-paragkamian.github.io/sarrislab-gr/`. Click through every
-   page.
-3. **Connect the domain.** In *Settings > Pages > Custom domain* enter
-   `sarrislab.gr` and Save. Then change the DNS records of the domain, which
-   are currently managed at WordPress.com, as described in GitHub's guide to
-   [managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site):
-   - four `A` records for `sarrislab.gr` pointing to `185.199.108.153`,
-     `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
-     (replacing the WordPress ones);
-   - a `CNAME` record for `www` pointing to `savvas-paragkamian.github.io`.
-4. **Switch on HTTPS.** When GitHub shows the domain check as passed (it can
-   take up to a day), tick **Enforce HTTPS** on the same settings page.
-5. **Close WordPress last.** Keep the WordPress site until the new one has
-   been online for a while, and keep the *domain registration* itself renewed
-   even after the WordPress plan ends. Before closing it, download an export
-   of its content and media library: this repository holds web-sized copies
-   of the photos, not the full-resolution originals, and the long biographies
-   of the old `/members/` page were not carried over.
+  | Type | Name | Value |
+  | --- | --- | --- |
+  | A | *(empty)* | `185.199.108.153` |
+  | A | *(empty)* | `185.199.109.153` |
+  | A | *(empty)* | `185.199.110.153` |
+  | A | *(empty)* | `185.199.111.153` |
+  | CNAME | `www` | `savvas-paragkamian.github.io` |
 
-The old address `/members/` forwards to `/people/`; all other page addresses
-are unchanged, so existing links and search results keep working.
+  The last value is the GitHub account that owns this repository, without the
+  repository name. It changes only if the repository moves to another account.
+- **The file `CNAME`** in this repository tells GitHub which domain the site
+  belongs to. Do not edit or delete it.
+- **If the browser ever warns about the certificate** of `https://sarrislab.gr`:
+  in *Settings > Pages* remove the custom domain and save, enter `sarrislab.gr`
+  again and save, and a few minutes later tick **Enforce HTTPS**. This was
+  needed once, when the domain moved.
+- **History.** The site moved here from WordPress.com in December 2026. The
+  old address `/members/` forwards to `/people/`; all other page addresses
+  stayed the same. The photos here are web-sized copies, and the long
+  biographies of the old members page were not carried over.
 
 ## For the technically curious
 

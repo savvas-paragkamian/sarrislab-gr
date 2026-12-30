@@ -2,7 +2,10 @@
 
 This repository is the website of the Sarris Lab (https://sarrislab.gr), a
 microbiology research lab. It is a small Jekyll site that **GitHub Pages builds
-and publishes by itself** from the `main` branch.
+and publishes by itself** from the `main` branch. The site is live: whatever
+reaches `main` is on the public website a minute or two later. The repository
+is public as well, including its history, so commit only what may appear on
+the website.
 
 The people who ask you for changes are researchers, not programmers. They will
 describe what they want in everyday language ("add our new PhD student", "we
@@ -50,16 +53,37 @@ around their centre, so a roughly square portrait works best. Without a photo
 the lab logo is shown.
 
 **Someone leaves the lab.** Remove their block from `_data/people.yml`, delete
-their photo, and add a line `- **Name** *(Role)*` to the "Previous members"
-list in `pages/people.md`. Ask where in the list it should go if that is not
-stated; the existing list is not alphabetical.
+their photo, and add a line `- **Name** *(Role)*` at the **top** of the
+"Previous members" list in `pages/people.md`: the most recent leavers come
+first. Write the role with capitals like the other lines (`Undergraduate
+Student`, `PhD Student`, `Postdoctoral Fellow`). When a first name is given
+and two members share it, say in the pull request which person you took it
+to be.
 
-**Add a publication.** Add one line at the **top** of the list in
-`pages/publications.md`. Every line starts with `1.` because the site numbers
-the list automatically, counting down from the newest. Follow the citation style
-of the neighbouring entries, wrap the DOI address in `<` and `>`, and put
-species names in `*asterisks*`. Leave the `{: reversed="reversed"}` line at the
-end of the list in place: it produces the countdown numbering.
+**Add a publication.** Add one line to the list in `pages/publications.md`,
+newest first, so normally at the **top**. Every line starts with `1.` because
+the site numbers the list automatically, counting down from the newest. Leave
+the `{: reversed="reversed"}` line at the end of the list in place: it
+produces the countdown numbering.
+
+- *What belongs on the list.* Papers that have P. F. Sarris among the authors.
+  Papers by lab members without him were added once and removed again at the
+  lab's request. Preprints (bioRxiv, Research Square), conference abstracts
+  and patents have not been listed so far. If a request would add one of
+  these, do the rest and ask about it in the pull request. When a preprint
+  comes out in a journal, list the journal version.
+- *Take the details from the publisher*, not from memory and not from a Google
+  Scholar profile, whose entries are shortened and include preprints. Look the
+  DOI up at Crossref (`https://api.crossref.org/works/<DOI>`) for the authors,
+  title, journal, volume and pages, and confirm that `https://doi.org/<DOI>`
+  opens the paper.
+- *Citation style* (APA, the style of most entries in the list): `Family, I. I.,
+  Family, I., & Family, I. I. (Year). Title. Journal, volume(issue), pages.
+  <https://doi.org/...>`. Write the title in sentence case, but keep the
+  capitals of genus, gene and place names and of abbreviations (`Arabidopsis`,
+  `WRKY`, `Greece`, `NLR`), and capitalise the first word after a colon. With
+  more than 20 authors, list the first 19, then `. . .`, then the last one.
+  Put species names in `*asterisks*` and the DOI address between `<` and `>`.
 
 **Highlight a publication.** Add a block to `_data/selected_publications.yml`.
 Without an `image:` line the card is drawn from the text fields, which is the
@@ -126,6 +150,32 @@ If only Python is available, `python3 scripts/check_site.py _site` checks an
 already built site. For changes to layout or CSS, look at the result in a
 browser at desktop and phone widths before proposing it.
 
+The automatic check covers links and pictures inside the site only. When you
+add or change a link to another website, open it and confirm it shows the
+intended page. A status of "200 OK" is not enough: one institute link on this
+site once returned 200 while showing a "page not found" notice.
+
+## Publishing and the domain
+
+- **Fetch before you push, and never force-push.** People edit files directly
+  on github.com, and GitHub itself commits to `main` when the Pages settings
+  change. If the remote has moved, rebase your commit on top of it.
+- **After a merge**, GitHub starts a "pages build and deployment" run. When it
+  is green the change is online, though a browser may show the old page for up
+  to ten minutes.
+- **The file `CNAME`** in the repository root holds the site's domain name.
+  Never edit or delete it.
+- **Leave the custom domain in the Pages settings alone** unless you are asked
+  to change it. Removing or changing it, in the web interface or through the
+  API, makes GitHub commit "Delete CNAME" and "Create CNAME" to `main` and
+  detaches the domain for a moment. Removing it and adding it straight back is
+  GitHub's documented fix for a stuck HTTPS certificate, and the only reason
+  to do it.
+- **The domain's DNS is not in this repository.** `sarrislab.gr` is registered
+  at Papaki, which also hosts its DNS records; only someone with the lab's
+  Papaki login can change them. The README lists the records. If a request
+  needs a DNS change, say exactly which record and let the lab make it.
+
 ## Design and technical limits
 
 - GitHub Pages builds the site with its own fixed Jekyll version and a fixed
@@ -145,7 +195,6 @@ browser at desktop and phone widths before proposing it.
   background, white headings, mauve accents. When asked for a design change,
   adjust the variables at the top of `assets/css/style.css` first.
 - Files and folders listed under `exclude:` in `_config.yml` (this file, the
-  README, `scripts/`) are not published. If you add another file that is not
-  meant for visitors, list it there too.
-- A file named `CNAME` in the repository root, if present, connects the site to
-  its domain name. Never edit or delete it.
+  README, `scripts/`) are not published on the website. If you add another
+  file that is not meant for visitors, list it there too. They are still
+  readable in the public repository.
