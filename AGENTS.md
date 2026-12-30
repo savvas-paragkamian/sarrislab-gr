@@ -27,10 +27,12 @@ Content requests almost always touch only `pages/`, `_data/` and `assets/images/
 | What the visitor sees | File to edit |
 | --- | --- |
 | Home: intro text and picture tiles | `pages/home.md` (tiles are listed at the top of the file) |
+| Home: temporary announcement at the top (only at times) | `pages/home.md` |
 | People: current members | `_data/people.yml` |
 | People: previous members, group-photo slideshow | `pages/people.md`, photos in `assets/images/people/group/` |
 | Research | `pages/research.md` |
 | Publications: full numbered list | `pages/publications.md` |
+| Publications: preprints under review | `pages/publications.md` |
 | Publications: highlighted cards | `_data/selected_publications.yml` |
 | Funding | `pages/funding.md` |
 | About: text, map, teaching | `pages/about.md` |
@@ -53,10 +55,12 @@ around their centre, so a roughly square portrait works best. Without a photo
 the lab logo is shown.
 
 **Someone leaves the lab.** Remove their block from `_data/people.yml`, delete
-their photo, and add a line `- **Name** *(Role)*` at the **top** of the
+their photo, and add a line `- **Name** *(Role, 2025-2026)*` at the **top** of the
 "Previous members" list in `pages/people.md`: the most recent leavers come
 first. Write the role with capitals like the other lines (`Undergraduate
-Student`, `PhD Student`, `Postdoctoral Fellow`). When a first name is given
+Student`, `PhD Student`, `Postdoctoral Fellow`). The years are the person's
+time in the lab; leave them out if you were not told them, as in the older
+lines, and do not guess. When a first name is given
 and two members share it, say in the pull request which person you took it
 to be.
 
@@ -97,9 +101,32 @@ plus three short paragraphs) and place the new one at the top.
 
 **Add photos.** Put them in `assets/images/about/lab-photos/` (gallery) or
 `assets/images/people/group/` (slideshow). Both folders are displayed
-automatically, sorted by file name in reverse, so higher numbers and later
-dates come first. Name new photos starting with the date, for example
-`2027-05-18-field-trip.jpg`, and they will appear before the older ones.
+automatically, sorted by file name in reverse, so the names decide the order:
+
+- *Gallery*: start the name with the date the photo was taken, for example
+  `2027-05-18-field-trip.jpg`. Newer photos then come first.
+- *Slideshow*: continue the numbering, so after `group-photo-4.jpg` comes
+  `group-photo-5.jpg`. Do not start these names with a date: they would be
+  shown last.
+
+Keep the older photos when you add new ones. A new group photo can also go on
+the People tile of the home page: save a copy about 1200 pixels wide as
+`assets/images/home/tile-people-YEAR.jpg` and change the `image:` line of that
+tile in `pages/home.md`.
+
+**Put an announcement on the home page.** From time to time the lab shows a
+picture, such as a Christmas card, at the top of the home page for a while.
+There is no separate section for this: it is one picture line in
+`pages/home.md`, just above the large logo picture, ending in
+`{: .announcement}`, which keeps it centred and at a sensible size:
+
+```markdown
+![Short description](/assets/images/about/lab-photos/2026-12-christmas-card.jpg){: .announcement}
+```
+
+To take it down, delete that line and keep the picture file. Nothing removes
+an announcement automatically, so say in the pull request that it has to be
+taken down later.
 
 **Change text on a page.** Edit the Markdown in `pages/`. Change only what was
 asked. The existing wording, including names and their spelling, belongs to
@@ -121,6 +148,11 @@ notice in the pull request instead.
   on the long side and keep them under roughly 500 KB; phone originals of
   several megabytes make the pages slow. Give every picture in a page a short
   description in the square brackets.
+- **Photos straight from a phone** need two more steps before they are
+  committed. Convert iPhone `.heic` files to `.jpg`: most browsers cannot show
+  them and the gallery skips them. Remove the hidden photo data (EXIF), which
+  often includes the GPS position, after turning the picture upright. Do not
+  commit the original files, because the repository's history is public.
 - **A picture beside text**: write `{: .left}` or `{: .right}` directly after
   the picture, as in `pages/research.md`. Put the picture before the paragraph
   it should sit next to.

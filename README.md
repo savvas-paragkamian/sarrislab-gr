@@ -38,11 +38,12 @@ open the folder and choose **Add file > Upload files**.
 | To change... | open... |
 | --- | --- |
 | Home page text and the picture tiles | `pages/home.md` |
+| Temporary announcement at the top of the home page | `pages/home.md` |
 | Current lab members | `_data/people.yml` |
 | Previous members | `pages/people.md` |
 | Group photos at the top of People | upload to `assets/images/people/group/` |
 | Research page | `pages/research.md` |
-| List of all publications | `pages/publications.md` |
+| List of all publications, and preprints under review | `pages/publications.md` |
 | Highlighted publications (the cards) | `_data/selected_publications.yml` |
 | Funding page | `pages/funding.md` |
 | About page (information, map, teaching) | `pages/about.md` |
@@ -61,9 +62,15 @@ Each of these files starts with a short note that explains how to edit it.
 - **Photos**: use simple file names without spaces or Greek letters
   (`maria-papadaki.jpg`). If you can, shrink photos to about 1600 pixels wide
   before uploading; phone originals are very large and slow the site down.
+  iPhone `.heic` photos do not show on the website: save them as `.jpg` first.
+  Phone photos can also contain the place where they were taken, so remove the
+  location before uploading, or ask your coding agent to prepare them.
 - **The gallery and the slideshow fill themselves** from their folders.
-  Photos are sorted by file name with the latest first, so a name that starts
-  with the date (`2027-05-18-field-trip.jpg`) puts a new photo at the front.
+  Photos are sorted by file name with the latest first. In the gallery, start
+  the name with the date (`2027-05-18-field-trip.jpg`). In the slideshow,
+  use the next number (`group-photo-5.jpg`).
+- **An announcement on the home page**, such as a Christmas card, is a single
+  picture line in `pages/home.md`. It stays until someone deletes that line.
 - **Spaces at the start of a line matter** in `_data/` files and in the block
   between the two `---` lines at the top of a page. The safest way to add an
   entry is to copy an existing one and change its text.
