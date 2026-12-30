@@ -13,10 +13,10 @@ redirect_from:
 
 ## Previous members
 
-<!-- One line per person:  - **Name** *(Role)*  -->
-- **Dimitra Karanatsiou** *(Undergraduate Student)*
-- **Panagiotis Dritsopoulos** *(Undergraduate Student)*
-- **Pelagia Kapouralou** *(Undergraduate Student)*
+<!-- One line per person:  - **Name** *(Role, years)*  (leave the years out if unknown) -->
+- **Dimitra Karanatsiou** *(Undergraduate Student, 2025-2026)*
+- **Panagiotis Dritsopoulos** *(Undergraduate Student, 2025-2026)*
+- **Pelagia Kapouralou** *(Undergraduate Student, 2025-2026)*
 - **Tonia Papoulia** *(Undergraduate Student)*
 - **Eva Koutentaki** *(Undergraduate Student)*
 - **Katerina Antonou** *(Undergraduate Student)*
