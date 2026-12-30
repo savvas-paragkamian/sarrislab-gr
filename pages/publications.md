@@ -10,6 +10,16 @@ Click on the image to be redirected to PubMed.
 <!-- The highlighted publications are listed in _data/selected_publications.yml -->
 {% include selected-publications.html %}
 
+## Preprints under review
+
+<!--
+  Newest first, one line each, written like the list below.
+  When a preprint comes out in a journal, delete it here and add the journal version to "All Publications".
+-->
+1. Michalopoulou, V. A., Soultatos, S. K., Paragkamian, S., Arapitsas, N. P., Margaritopoulou, T., Triviza, M.-F., Kosenaki, S., Kalogeropoulou, E., Markellou, E., Markakis, E. A., & Sarris, P. F. (2026). Halophytic endophytes provide transferable immune functions for crop resilience. bioRxiv. <https://doi.org/10.64898/2026.07.21.739774>
+1. Paragkamian, S., Christakis, C. A., Michalopoulou, V. A., Plakogiannaki, M., Soultatos, S., Arapitsas, N. P., Vaxevanopoulos, M., Sotiriadis, Y., Pennos, C., Markakis, E. A., & Sarris, P. F. (2026). A thousand meters deep: Vertical profiling of the subterranean microbes of Gourgouthakas Cave. bioRxiv. <https://doi.org/10.64898/2026.03.19.712943>
+{: reversed="reversed"}
+
 ## All Publications
 
 Visit [Google Scholar](https://scholar.google.gr/citations?user=FfUijAgAAAAJ&hl=en&oi=ao) for all publications.

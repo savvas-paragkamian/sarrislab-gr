@@ -68,10 +68,12 @@ produces the countdown numbering.
 
 - *What belongs on the list.* Papers that have P. F. Sarris among the authors.
   Papers by lab members without him were added once and removed again at the
-  lab's request. Preprints (bioRxiv, Research Square), conference abstracts
-  and patents have not been listed so far. If a request would add one of
-  these, do the rest and ask about it in the pull request. When a preprint
-  comes out in a journal, list the journal version.
+  lab's request. Preprints go in the separate "Preprints under review" section
+  of the same page, and only when the lab asks for them. When a preprint comes
+  out in a journal, delete it there and add the journal version to the main
+  list. Conference abstracts and patents have not been listed so far. If a
+  request would add one of these, do the rest and ask about it in the pull
+  request.
 - *Take the details from the publisher*, not from memory and not from a Google
   Scholar profile, whose entries are shortened and include preprints. Look the
   DOI up at Crossref (`https://api.crossref.org/works/<DOI>`) for the authors,

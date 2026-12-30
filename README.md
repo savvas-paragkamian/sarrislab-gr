@@ -68,8 +68,8 @@ Each of these files starts with a short note that explains how to edit it.
   between the two `---` lines at the top of a page. The safest way to add an
   entry is to copy an existing one and change its text.
 - **The publication list** holds the papers that have P. F. Sarris among the
-  authors, newest first. So far preprints have not been listed; a paper is
-  added once it is published in a journal.
+  authors, newest first. Preprints have their own section, "Preprints under
+  review"; once one is published in a journal, move it to the main list.
 - **This repository is public.** Anyone can read every file in it, including
   all earlier versions, so only put here what may appear on the website.
 
