@@ -5,6 +5,14 @@ permalink: /funding/
 
 <!-- To add a project: copy one block (from "###" to the "Coordinator" line), paste it at the top and change the text. -->
 
+### David Baltimore Biomedical Research Grant
+
+Exploring Extreme-Environment Microbes for Anti-inflammatory and Anticancer Potential Through Drosophila Models
+
+Fondation Santé, 2026 – 2027
+
+Coordinator: SarrisLab – IMBB
+
 ### BIOMAC-BP
 
 Bio-Stabilized Multiphase Materials as Carriers for Biopesticides
