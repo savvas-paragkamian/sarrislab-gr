@@ -244,6 +244,7 @@ main h2 { clear: both; }
 .page-home main { text-align: center; }
 .page-home main > p { max-width: var(--text-width); margin-left: auto; margin-right: auto; }
 .page-home main > p:has(> img) { max-width: 900px; }
+.page-home main img.announcement { width: 100%; max-width: 420px; }   /* temporary announcement at the top */
 .page-home main > h2 { margin-top: 1rem; }
 
 /* People: previous members in two columns under a centred heading */

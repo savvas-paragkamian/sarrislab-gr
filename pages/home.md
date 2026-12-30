@@ -33,6 +33,11 @@ tiles:
     image: /assets/images/home/tile-location.jpg
 ---
 
+<!-- Temporary announcement. To take it down, delete the picture line below.
+     For the next one, put a new picture line in the same place. -->
+
+![Christmas card from the Sarris Lab: a tree made of culture plates and microbes, wishing a merry Christmas and a happy New Year in Greek](/assets/images/about/lab-photos/2026-12-christmas-card.jpg){: .announcement}
+
 ![Sarris Lab logo surrounded by microscopy images, a protein structure and culture plates](/assets/images/home/hero.png)
 
 ## Tackling global issues
