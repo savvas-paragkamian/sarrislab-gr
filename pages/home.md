@@ -25,8 +25,8 @@ tiles:
 
   - title: People
     link: /people/
-    image: /assets/images/home/tile-people.jpg
-    position: 7% 48%
+    image: /assets/images/home/tile-people-2026.jpg
+    position: 50% 45%
 
   - title: Location
     link: /about/
